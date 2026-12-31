@@ -1,0 +1,12 @@
+services:
+  sufra:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      JWT_SECRET: change-me-in-production
+      SEED_DEMO: "1"
+    volumes:
+      - sufra-data:/app/data
+volumes:
+  sufra-data:
